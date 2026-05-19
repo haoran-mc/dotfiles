@@ -17,6 +17,9 @@
   - y 代表更新本地存储库
   - u 代表系统更新
 
+- pacman -S --overwrite '*' imagemagick
+  - 更新过程出问题中断，导致留下了残缺状态，那就增加 --overwrite '*' 有冲突直接覆盖，不报错停止
+
 - `pacman -Qdtq | pacman -Rs -` 如果需要这个依赖的包已经被删除了，这条命令可以删除所有不再需要的依赖项
 
 
