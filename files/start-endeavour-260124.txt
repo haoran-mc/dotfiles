@@ -30,4 +30,8 @@
 
     系统设置 → 键盘 → 虚拟键盘，选 fcitx5，注销重登。KDE Wayland 下 fcitx5 需要在 KDE 自己的设置里注册为"虚拟键盘"。
 
+9. yay -S visual-studio-code-bin
+10. git clone tldr
+11. yay -S nerd-fonts-sf-mono
+12. 修改 dotfiles/.config/fontconfig/fonts.conf <monospace fonts 等宽字体> 为正确的名字
 
