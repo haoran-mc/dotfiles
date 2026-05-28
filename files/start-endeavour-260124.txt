@@ -34,4 +34,5 @@
 10. git clone tldr
 11. yay -S nerd-fonts-sf-mono
 12. 修改 dotfiles/.config/fontconfig/fonts.conf <monospace fonts 等宽字体> 为正确的名字
+13. yay -S spectacle
 
