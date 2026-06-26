@@ -6,6 +6,7 @@
 - launchctl unload ~/Library/LaunchAgents/com.example.app.plist 移除一个服务
 - launchctl start com.example.app 启动一个服务
 - launchctl stop com.example.app 停止一个服务
+- launchctl print gui/$(id -u)/com.user.screenlogs
 
 * 二、launch 配置项说明
 ** 2.1 Label 指定名字

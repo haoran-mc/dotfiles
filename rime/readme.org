@@ -5,9 +5,9 @@
   ├── cn_dicts/                        # 中文字表、词典
   ├── opencc/                          # 自定义短语
   │    ├──follow_letter.txt            # 单字 follow，因为形码本来就是保证编码输入单字，所以这里可以迁移到 custom_phrase.txt
-  │    └──hu_cf.txt                    # dockerhub 开源社区提供的镜像
-  ├── custom_phrase.txt                # 自定义短语
-  ├── default.custom.yaml              # 入口配置
+  │    └──hu_cf.txt                    # 拆字
+  ├── custom_phrase.txt                # 自定义编码、调整编码权重
+  ├── default.custom.yaml              # 入口配置，/ 不上展，做为 symbols 的前缀
   ├── dict_*.dict.yaml                 # 码表文件
   ├── hu.schema.yaml                   # 配置文件：虎码单字
   ├── hupy.schema.yaml                 # 配置文件：虎码反查
