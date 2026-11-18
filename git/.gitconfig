@@ -20,6 +20,7 @@
 	lp = log --patch
 	la = log --format='%an <%ae>'
 	lg = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+	graph = log --graph --oneline --decorate --all --date-order
 # [commit]
 # 	template = /Users/haoran/.stCommitMsg    # 指定提交消息的模板文件位置
 [http]
