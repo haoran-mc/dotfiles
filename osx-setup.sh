@@ -75,6 +75,11 @@ __link_file ~/dotfiles/.config/alacritty/alacritty-osx.toml ~/.config/alacritty/
 __current_status "linking nvim"
 __link_file ~/dotfiles/.config/nvim ~/.config/nvim
 
+# karabiner 键修改
+__current_status "linking karabiner"
+mkdir -p ~/config/karabiner
+__link_file ~/dotfiles/.config/karabiner/karabiner.json ~/.config/karabiner/karabiner.json
+
 ### init home directory #########################
 source $HOME/dotfiles/scripts/setup-home.sh
 
