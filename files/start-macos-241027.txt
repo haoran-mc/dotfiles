@@ -16,7 +16,7 @@
 11. brew install syncthing
 12. orbstack.dev
     - brew install buildkit
-
+13. backgroundmusic 单独控制浏览器音量
 
 macos has built-in python3
 
