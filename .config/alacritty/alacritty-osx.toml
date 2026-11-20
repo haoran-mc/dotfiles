@@ -87,6 +87,11 @@ multiplier = 3
 # cursor remains hidden after moving the mouse
 hide_when_typing = false
 
+[keyboard]
+bindings = [
+    # Codex TUI：在备用屏幕里让 Shift+Enter 发送 Ctrl+J。
+    { key = "Enter", mods = "Shift", mode = "Alt|~Vi|~Search", chars = "\u000a" },
+]
 
 # [colors.primary]
 # foreground = '0xeeeeec'
