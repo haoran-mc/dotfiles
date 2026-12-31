@@ -30,7 +30,7 @@ fi
 
 ### link dotfiles #########################
 __current_status "linking dotfiles"
-dotfiles=(.ctags .bashrc .zshrc)
+dotfiles=(.ctags .bashrc .zprofile .zshrc)
 for file in ${dotfiles[@]}; do
     __current_status "linking ${file}"
     __link_file ~/dotfiles/$file ~/$file
