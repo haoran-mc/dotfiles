@@ -1,0 +1,7 @@
+# 项目没有自己的 clang-format 配置时使用
+BasedOnStyle: LLVM
+IndentWidth: 4           # 每级缩进 4 个空格
+UseTab: Never            # 不使用制表符
+ColumnLimit: 0           # 不限制行宽
+SortIncludes: Never      # 保持头文件顺序
+IncludeBlocks: Preserve  # 保留头文件分组
